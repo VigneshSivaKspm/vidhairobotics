@@ -1,6 +1,25 @@
-node_modules
-dist
-*.log
-e2e/screenshots
-.env*
+# Dependencies and build output (Vercel installs and builds these itself)
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Vercel CLI project link
 .vercel
+
+# Test output
+coverage/
+e2e/screenshots/
+
+# Logs
+*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
