@@ -1,0 +1,4 @@
+# Demo / staging build: block all crawlers.
+# For production, replace with "Allow: /", add a Sitemap line and remove the noindex meta tag.
+User-agent: *
+Disallow: /

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap preparation for a future production launch. Replace https://www.example.com with the real
+  domain, add category and product URLs (ideally generated at build time) and reference this file
+  from robots.txt. The demo build blocks all crawlers, so nothing here is submitted anywhere.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc></url>
+  <url><loc>https://www.example.com/shop</loc></url>
+  <url><loc>https://www.example.com/categories</loc></url>
+  <url><loc>https://www.example.com/solutions</loc></url>
+  <url><loc>https://www.example.com/about</loc></url>
+  <url><loc>https://www.example.com/contact</loc></url>
+  <url><loc>https://www.example.com/faq</loc></url>
+</urlset>
